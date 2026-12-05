@@ -1,8 +1,19 @@
 # Lifeline
+
 Easy access to important Android lifecycle information
 
-[![Build Status](https://travis-ci.org/Commit451/Lifeline.svg?branch=master)](https://travis-ci.org/Commit451/Lifeline)
-[![](https://jitpack.io/v/Commit451/Lifeline.svg)](https://jitpack.io/#Commit451/Lifeline)
+[![Build](https://github.com/Commit451/Lifeline/actions/workflows/ci.yml/badge.svg)](https://github.com/Commit451/Lifeline/actions/workflows/ci.yml)
+[![Maven Central](https://img.shields.io/maven-central/v/com.commit451/lifeline.svg?label=Maven%20Central)](https://central.sonatype.com/artifact/com.commit451/lifeline)
+
+## Dependency
+
+Add `mavenCentral()` to your dependency repositories, then use the latest published version:
+
+```kotlin
+dependencies {
+    implementation("com.commit451:lifeline:2.0.3")
+}
+```
 
 # Basic Usage
 In your `Application` class
