@@ -13,10 +13,14 @@ version = providers.gradleProperty("VERSION_NAME").get()
 
 android {
     namespace = "com.commit451.lifeline"
-    compileSdk = 37
+    compileSdk {
+        version = release(libs.versions.compileSdk.get().toInt()) {
+            minorApiLevel = libs.versions.compileSdkMinor.get().toInt()
+        }
+    }
 
     defaultConfig {
-        minSdk = 14
+        minSdk = libs.versions.libraryMinSdk.get().toInt()
     }
 
     compileOptions {
@@ -26,6 +30,12 @@ android {
 
     testOptions {
         unitTests.isIncludeAndroidResources = true
+    }
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
     }
 }
 

@@ -7,6 +7,11 @@ benManesVersions = "0.67.0"
 junit = "4.13.2"
 annotation = "1.11.0"
 appcompat = "1.8.0"
+compileSdk = "37"
+compileSdkMinor = "2"
+targetSdk = "37"
+libraryMinSdk = "14"
+sampleMinSdk = "23"
 
 [libraries]
 appcompat = { module = "androidx.appcompat:appcompat", version.ref = "appcompat" }
